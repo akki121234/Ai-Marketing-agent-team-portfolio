@@ -1,6 +1,6 @@
 # AI Marketing Team: AI agents for repetitive marketing work
 
-*👉 Start here: [Read the case study (PDF)](<Case_Study_AI_Automation (1).pdf>)*
+*👉 Start here: [Read the case study (PDF)](<Start Here_Ai Automation_Case_study.pdf>)*
 
 ## The business problem
 Marketing teams spend days every month on research, data analysis, reporting and content. Small teams lack time, and agencies are expensive.
@@ -23,15 +23,19 @@ A marketer writes one brief, and a team of AI agents delivers the work, even ove
 - People review and approve; calculations follow fixed rules
 
 ## Sample outputs (test brand: GlowVeda)
+- [Data analysis: channel and product performance](<Data Analysis channel and product.xlsx>)
 - [Social media captions](captions.xlsx)
 
-![Post 1](post_1.png) ![Post 2](post_2.png)
+![Post 1](post_1.png) ![Post 2](post_2.png) ![Post 3](post_3.png)
 
 ## How it works
 Built two ways, so a company can choose by budget and quality:
 
 ![Version 1: Python](python_architecture.png)
 ![Version 2: Claude Code](claude_code_architecture.png)
+
+## Also in the case study: SheetPilot
+A prototype AI assistant for Excel and Google Sheets that turns plain-English requests into checked spreadsheet work: cleaning data, lookups, pivots and ROAS/CAC reports, with a preview before any change.
 
 ---
 Built by Akkshay Verma · Digital Transformation & Growth Marketing · akkiaasaan@gmail.com
