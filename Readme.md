@@ -1,25 +1,37 @@
-# AI Marketing Team: Python vs Claude Code
+# AI Marketing Team: AI agents for repetitive marketing work
 
-One task written in Notion → AI agents deliver research, data analysis, a 3-month strategy, a content calendar and post designs. Runs on a schedule, even overnight.
+*👉 Start here: [Read the case study (PDF)](<Case_Study_AI_Automation (1).pdf>)*
 
-I built it two ways so a company can choose by budget and quality.
+## The business problem
+Marketing teams spend days every month on research, data analysis, reporting and content. Small teams lack time, and agencies are expensive.
 
-## Version 1: Python
+## The solution
+A marketer writes one brief, and a team of AI agents delivers the work, even overnight:
 
-![Python architecture](python_architecture.png)
+| AI agent | Delivers |
+| --- | --- |
+| Researcher | Market and competitor research report |
+| Data analyst | Channel and product analysis, weekly dashboard |
+| Strategist | 3-month campaign plan with budget split |
+| Content creator | Content calendar and social captions |
+| Designer | Branded social posts and presentation |
 
-## Version 2: Claude Code
+## Benefit to a company
+- Campaign plans overnight instead of days
+- Less agency spend on routine work
+- The same quality and format every time
+- People review and approve; calculations follow fixed rules
 
-![Claude Code architecture](claude_code_architecture.png)
+## Sample outputs (test brand: GlowVeda)
+- [Social media captions](captions.xlsx)
 
-## Which one to choose
+![Post 1](post_1.png) ![Post 2](post_2.png)
 
-| | Python | Claude Code |
-| --- | --- | --- |
-| Cost | Lower, pay per use | Higher, fixed plan |
-| Quality | Good | Stronger |
-| Setup | More code | Plain-English rules |
-| Upkeep | More | Less |
-| Best for | High volume, tight budget | Quality first, small team |
+## How it works
+Built two ways, so a company can choose by budget and quality:
 
-*Built by Akkshay Verma · Growth & Performance Marketing · akkiaasaan@gmail.com*
+![Version 1: Python](python_architecture.png)
+![Version 2: Claude Code](claude_code_architecture.png)
+
+---
+Built by Akkshay Verma · Digital Transformation & Growth Marketing · akkiaasaan@gmail.com
