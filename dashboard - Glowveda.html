@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<style>
+body{margin:0;font-family:system-ui,sans-serif;background:#f4f1ea;color:#161616}
+main{max-width:1100px;margin:0 auto;padding:32px 20px}
+h1{margin:0 0 4px;font-size:32px} .meta{color:#555;margin-bottom:24px}
+section,.insights{background:#fff;border-radius:12px;padding:20px;margin-bottom:20px}
+.insights li{margin:8px 0;line-height:1.5}
+.chart{height:320px;margin-bottom:16px}
+.table{overflow-x:auto} table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid #eee;white-space:nowrap}
+th{background:#f7f7f7}
+</style></head><body><main>
+<h1>Performance Dashboard</h1>
+<div class="meta">Task: Weekly report · Updated 10 Dec 2026, 08:58 PM</div>
+<div class="insights"><h2>Key insights (Groq AI)</h2><ul><li>Google Ads ROAS 4.97 exceeds overall 4.69, so shifting 10 % of total ad spend ($10,580) from other channels to Google could raise revenue by ~$52,600 while keeping ROAS stable.</li><li>Overall ad spend 105,800 yields 496,600 revenue; to hit a target ROAS of 5.0, spend should be capped at 99,320, freeing $6,480 for other uses.</li><li>Weekly data shows no change between 2026‑12‑06 and 2026‑12‑08, indicating campaign performance is stagnant; review creative and targeting to reignite growth.</li><li>Google Ads revenue 116,200 represents 23.4 % of total revenue; increasing its spend by 20 % to $28,080 could raise revenue by ~$23,300 if ROAS stays constant.</li></ul></div>
+<section><h2>Overall Roas</h2><div class="table"><table><thead><tr><th>total_revenue</th><th>total_adcost</th><th>overall_roas</th></tr></thead><tbody><tr><td>496600</td><td>105800</td><td>4.693761814744802</td></tr></tbody></table></div></section><section><h2>Top Channel Roas</h2><div class="chart"><canvas id="c1"></canvas></div><div class="table"><table><thead><tr><th>channel</th><th>revenue</th><th>spend</th><th>roas</th></tr></thead><tbody><tr><td>Google Ads</td><td>116200</td><td>23400</td><td>4.965811965811966</td></tr></tbody></table></div></section><section><h2>Weekly History</h2><div class="chart"><canvas id="c2"></canvas></div><div class="table"><table><thead><tr><th>date</th><th>total_revenue</th><th>total_adcost</th><th>overall_roas</th><th>revenue</th><th>spend</th><th>roas</th></tr></thead><tbody><tr><td>2026-12-06</td><td>496600.0</td><td>105800.0</td><td>4.693761814744802</td><td>116200.0</td><td>23400.0</td><td>4.965811965811966</td></tr><tr><td>2026-12-08</td><td>496600.0</td><td>105800.0</td><td>4.693761814744802</td><td>116200.0</td><td>23400.0</td><td>4.965811965811966</td></tr></tbody></table></div></section>
+</main><script>new Chart(document.getElementById('c1'),{type:'bar',data:{labels:["Google Ads"],datasets:[{"label": "revenue", "data": [116200.0]}, {"label": "spend", "data": [23400.0]}, {"label": "roas", "data": [4.965811965811966]}]},options:{responsive:true,maintainAspectRatio:false}});new Chart(document.getElementById('c2'),{type:'bar',data:{labels:["2026-12-06", "2026-12-08"],datasets:[{"label": "total_revenue", "data": [496600.0, 496600.0]}, {"label": "total_adcost", "data": [105800.0, 105800.0]}, {"label": "overall_roas", "data": [4.693761814744802, 4.693761814744802]}]},options:{responsive:true,maintainAspectRatio:false}});</script></body></html>
