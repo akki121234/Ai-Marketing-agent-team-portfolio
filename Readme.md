@@ -1,6 +1,6 @@
 # AI Marketing Team: AI agents for repetitive marketing work
 
-*👉 Start here: [Read the case study (PDF)](<Start Here_Ai Automation_Case_study.pdf>)*
+👉 Start here: [Read the case study (PDF)](<Start Here_Ai Automation_Case_study.pdf>)
 
 ## The business problem
 Marketing teams spend days every month on research, data analysis, reporting and content. Small teams lack time, and agencies are expensive.
@@ -23,8 +23,16 @@ A marketer writes one brief, and a team of AI agents delivers the work, even ove
 - People review and approve; calculations follow fixed rules
 
 ## Sample outputs (test brand: GlowVeda)
-- [Data analysis: channel and product performance](<Data Analysis channel and product.xlsx>)
-- [Social media captions](captions.xlsx)
+Real outputs from the AI agents for GlowVeda, a test skincare brand. Word and Excel files download when opened: click the file, then "View raw".
+
+| AI agent | Output |
+| --- | --- |
+| Researcher | [Research report: market and competitor analysis](<research_report - Glowveda.docx>) |
+| Data analyst | [Channel and product performance](<Data Analysis channel and product - Glowveda.xlsx>) |
+| Strategist | [Campaign plan](<Glowveda Campaign Plan.docx.docx>) |
+| Content creator | [Content pack: captions and post ideas](<content_result - Glowveda.docx>) |
+| Content creator | [Social media captions](captions.xlsx) |
+| Designer | Branded social posts, shown below |
 
 ![Post 1](post_1.png) ![Post 2](post_2.png) ![Post 3](post_3.png)
 
